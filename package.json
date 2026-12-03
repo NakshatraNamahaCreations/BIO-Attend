@@ -1,0 +1,21 @@
+{
+  "name": "bio-attend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Receives punches from eSSL biometric devices (ADMS push) and serves attendance to the admin panel",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "add-device": "node scripts/add-device.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.22.0"
+  }
+}
